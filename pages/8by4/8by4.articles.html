@@ -1,61 +1,36 @@
+<!DOCTYPE html>
 <html lang="en">
+<meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
 
 <head>
-    <meta charset="UTF-8">
-    <title>My freakin' articles</title>
-    <link rel="stylesheet" href="../../css/custom.css">
-    <script src="../../js/custom/index.js"></script>
-    <embed name="Warlocks" src="/assets/music/Warlocks.mp3"
-        loop="true" hidden="true" autostart="true">
+    <link rel="icon" href="../../assets/profile_8by4.png">
+    <title>8by4's funny little things to say</title>
+    <link rel="stylesheet" href="../../styles/main.css">
+    <link rel="stylesheet" href="../../styles/landing.css">
 </head>
 
 <body>
+    <div class="container">
+        <div class="header" id="contributor-hero">
+            <img src="../../assets/profile_8by4.png">
+            <div id="contributor-details">
+                <h1>8by4.articles</h1>
+                <h2>8by4's funny little things to say</h2>
+            </div>
+        </div>
 
-    <!--nav bar-->
-    <div id="navbar"></div>
-    <script>
-        // Load navbar.html and inject it into the #navbar div
-        fetch("../../navbar.html")
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById("navbar").innerHTML = data;
-            })
-            .catch(error => console.error("Error loading navbar:", error));
-    </script>
+        <div id="nav"></div>
+        <div class="main">
+            <p><a href="articles/8by4.article2.html">
+                    2 -- My Pants Are Out to Get Me. -- March, 3 2026
+                </a></p>
+            <p><a href="articles/8by4.article1.html">
+                    1 -- I could possibly be an insane person(crazy) -- March, 3 2026
+                </a></p>
 
-    <!--site name-->
-    <div class="box left-element" style="width:auto;">
-        <h1 id="rainbow" class="maintext">
-            8by4.articles
-        </h1>
-        <h4 class="maintext" style="color: antiquewhite">
-            8by4's funny little things
-            <br>
-            to say
-        </h4>
-
+        </div>
     </div>
-
-    <br>
-    <br>
-    <br>
-    <br>
-
-    <!--desc-->
-    <div class="box2 descBox">
-        <h2 class="maintext" style="color: antiquewhite">
-            8by4's Articles :3
-        </h2>
-        
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="8by4.article1.html">0 -- 8by4.articles.1 -- March 3 2026</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="8by4.article2.html">0 -- 8by4.articles.2 -- March 3 2026</a>
-        </h3>
-        
-    </div>
-
 </body>
+<script src="/loadnav.js"></script>
 
 </html>

@@ -1,0 +1,54 @@
+#music-details {
+    color: green;
+}
+
+#thumbnail {
+    text-align: center;
+}
+
+#thumbnail img {
+    border-color: magenta;
+    border-width: 10px;
+    border-style: dotted;
+    max-width: 100%;
+    height: auto;
+}
+
+.header h1 {
+    color: darkseagreen;
+}
+
+.header h2 {
+    border-bottom-style: solid;
+    border-width: 1px;
+    padding-bottom: 12px;
+}
+
+.header h3 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.main p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.main ul,
+ol {
+    font-size: 18px;
+}
+
+@media only screen and (max-width: 600px) {
+    #thumbnail img {
+        border-width: 6px;
+    }
+
+    .main p {
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+    .main ul {
+        font-size: 14px;
+    }
+}

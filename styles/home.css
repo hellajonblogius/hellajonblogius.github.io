@@ -1,0 +1,94 @@
+#hero {
+    text-align: center;
+    padding: 24px;
+    outline-color: yellowgreen;
+    outline-width: 10px;
+    outline-offset: -10px;
+    outline-style: dotted;
+    margin: 10px;
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+#contributors {
+    text-align: center;
+    padding: 24px;
+    background-color: rgba(0, 0, 0, 0.75);
+    margin: 10px;
+    outline-color: magenta;
+    outline-width: 10px;
+    outline-offset: -10px;
+    outline-style: dotted;
+}
+
+.profiles-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0px;
+    width: 75%;
+    margin: auto;
+    padding-top: 16px;
+}
+
+.profile img {
+    max-width: 100px;
+    height: auto;
+    border-radius: 100%;
+    border-width: 10px;
+    border-style: dotted;
+    border-color: purple;
+}
+
+.profile {
+    padding: 12px;
+}
+
+.profile h2 {
+    color: purple;
+}
+
+#eggnog h2 {
+    color: orange;
+}
+
+#eggnog img {
+    border-color: orange;
+}
+
+.profile ul {
+    list-style: none;
+    padding: 0px;
+}
+
+.profile li {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+@media only screen and (min-width: 768px) {
+    body {
+        width: 60%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
+
+@media only screen and (max-width: 600px) {
+    .profiles-container {
+        width: 100%
+    }
+
+    .profile img {
+        border-width: 6px;
+    }
+
+    #hero {
+        outline-width: 6px;
+        outline-offset: -6px;
+    }
+
+    #contributors {
+        outline-width: 6px;
+        outline-offset: -6px;
+    }
+}

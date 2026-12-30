@@ -1,91 +1,46 @@
+<!DOCTYPE html>
 <html lang="en">
+<meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
 
 <head>
-    <meta charset="UTF-8">
-    <title>Beauty Incarnate</title>
-    <link rel="stylesheet" href="../../css/custom.css">
-    <script src="../../js/custom/index.js"></script>
+    <link rel="icon" href="/assets/profile_eggnog.png">
+    <title>beauty incarnate</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/landing.css">
 </head>
 
 <body>
+    <div class="container">
+        <div class="header" id="contributor-hero">
+            <img id="eggnog-profile" src="/assets/profile_eggnog.png">
+            <div id="contributor-details">
+                <h1>eggnog.arts</h1>
+                <h2>beauty incarnate</h2>
+            </div>
+        </div>
 
-    <!--nav bar-->
-    <div id="navbar"></div>
-    <script>
-        // Load navbar.html and inject it into the #navbar div
-        fetch("/navbar.html")
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById("navbar").innerHTML = data;
-            })
-            .catch(error => console.error("Error loading navbar:", error));
-    </script>
-
-    <!--site name-->
-    <div class="box left-element" style="width:auto;">
-        <h1 id="rainbow" class="maintext">
-            eggnog.arts
-        </h1>
-        <h4 class="maintext" style="color: antiquewhite">
-            Beauty Incarnate
-        </h4>
-
+        <div id="nav"></div>
+        <div class="main">
+            <p><a href="/pages/eggnog/arts/eggnog.art16.html">December 21, 2026 -- show me dirt</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art15.html">November 28, 2026 -- RoboDoc</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art14.html">October 10, 2026 -- Unjust Suprise</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art13.html">September 30, 2026 -- Lost</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art12.html">September 18, 2026 -- An Envious Monkey</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art11.html">September 18, 2026 -- manthing</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art10.html">September 17, 2026 -- freak</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art9.html">September 17, 2026 -- Rock, Paper, Scissors</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art8.html">September 17, 2026 -- Joey Fisticks and the Incredible Oak
+                    Log!</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art7.html">September 9, 2026 -- We See All</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art6.html">May 14, 2026 -- Breaking News</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art5.html">Mar 1, 2026 -- Tragedy Strikes</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art4.html">Mar 1, 2026 -- Zombie Outbreak</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art3.html">Mar 1, 2026 -- Macaroni Costume Contest</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art2.html">Feb 13, 2026 -- First Contact</a></p>
+            <p><a href="/pages/eggnog/arts/eggnog.art1.html">Backlog</a></p>
+        </div>
     </div>
-
-    <br>
-
-    <!--desc-->
-    <div class="box2 descBox">
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art16.html">December 21, 2026 -- show me dirt</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art15.html">November 28, 2026 -- RoboDoc</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art14.html">October 10, 2026 -- Unjust Suprise</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art13.html">September 30, 2026 -- Lost</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art12.html">September 18, 2026 -- An Envious Monkey</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art11.html">September 18, 2026 -- manthing</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art10.html">September 17, 2026 -- freak</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art9.html">September 17, 2026 -- Rock, Paper, Scissors</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art8.html">September 17, 2026 -- Joey Fisticks and the Incredible Oak Log!</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art7.html">September 9, 2026 -- We See All</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art6.html">May 14, 2026 -- Breaking News</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art5.html">Mar 1, 2026 -- Tragedy Strikes</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art4.html">Mar 1, 2026 -- Zombie Outbreak</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art3.html">Mar 1, 2026 -- Macaroni Costume Contest</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art2.html">Feb 13, 2026 -- First Contact</a>
-        </h3>
-        <h3 class="maintext" style="color: antiquewhite">
-            <a href="./eggnog.art1.html">Backlog</a>
-        </h3>
-    </div>
-
 </body>
+<script src="/loadnav.js"></script>
 
 </html>

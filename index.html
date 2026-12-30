@@ -1,61 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
+<meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
 
 <head>
-    <meta charset="UTF-8">
-    <title>The Blog</title>
-    <link rel="stylesheet" href="css/custom.css">
-    <script src="js/custom/index.js"></script>
-    <embed name="rem" src="assets/Warlocks.mp3" loop="true" hidden="true" autostart="true">
+    <title>The HellaJ Archive</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/home.css">
 </head>
 
 <body>
-    <!--nav bar-->
-    <div id="navbar"></div>
-    <script>
-        // Load navbar.html and inject it into the #navbar div
-        fetch("./navbar.html")
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById("navbar").innerHTML = data;
-            })
-            .catch(error => console.error("Error loading navbar:", error));
-    </script>
 
-    <!--site name-->
-    <div class="box left-element" style="width:auto;">
-        <h1 id="rainbow" class="maintext">
-            hella.j.8by4
-        </h1>
-        <h4 class="maintext" style="color: antiquewhite">
-            whatchulookin at
-        </h4>
-
+    <div id="hero">
+        <h1>The HellaJ Archive</h1>
+        <h2>HellaJ welcomes you...</h2>
+        <audio controls>
+            <source src="/assets/Warlocks.mp3">
+        </audio>
     </div>
 
-    <br>
-    <br>
-    <br>
-    <br>
-
-    <!--desc-->
-    <div class="box2 descBox">
-        <h2 class="maintext" style="color: antiquewhite">
-            about:
-        </h2>
-        <h3 class="maintext" style="color: antiquewhite">
-            = This is just a goofy place for my random brain shit
-        </h3>
-
+    <div id="contributors">
+        <h1>Contributors</h1>
+        <div class="profiles-container">
+            <div class="profile">
+                <img src="/assets/profile_8by4.png">
+                <h2>8by4</h3>
+                    <ul>
+                        <li><a href="/pages/8by4/8by4.articles.html">articles</a></li>
+                    </ul>
+            </div>
+            <div class="profile" id="eggnog">
+                <img src="/assets/profile_eggnog.png">
+                <h2>eggnog</h3>
+                    <ul>
+                        <li><a href="/pages/eggnog/eggnog.articles.html">articles</a></li>
+                        <li><a href="/pages/eggnog/eggnog.arts.html">arts</a></li>
+                        <li><a href="/pages/eggnog/eggnog.music.html">music</a></li>
+                    </ul>
+            </div>
+        </div>
     </div>
-
-
-
-
-
-
-
-
 </body>
 
 </html>
