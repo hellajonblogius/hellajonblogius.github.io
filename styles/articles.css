@@ -34,7 +34,7 @@
 }
 
 .main ul,
-ol {
+.main ol {
     font-size: 18px;
 }
 
@@ -48,7 +48,9 @@ ol {
         font-weight: bold;
     }
 
-    .main ul {
+    .main ul,
+    .main ol {
         font-size: 14px;
     }
+
 }
